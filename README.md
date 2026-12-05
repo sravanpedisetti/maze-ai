@@ -16,17 +16,17 @@ Maze environment with start, goal, paths, and walls
 - Agent movement and reset functionality
 
 ### Technologies Used:
-Python 
-Q-learning
-Tkinter
-Matplotlib
+- Python 
+- Q-learning
+- Tkinter
+- Matplotlib
 
 How to Run
 1. Install Python
-2. Install MAtplotlib:
-    pip install matplotlib
-3. Run the program:
-    python maze.py
+2. Install Matplotlib: 
+    **pip install matplotlib**
+3. Run the program: 
+    **python maze.py**
 4. Enter the maze dimensions and maze layout when prompted
 
 Maze Symbols
@@ -34,7 +34,7 @@ Symbol          Meaning
 S               Starting position
 G               Goal 
 .               Path
-#               Wall
+\#              Wall
 
 #### Learning Method
 The agent uses Q-learning to learn which actions are useful in each maze position through repeated training episodes.
