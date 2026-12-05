@@ -29,12 +29,13 @@ How to Run
     **python maze.py**
 4. Enter the maze dimensions and maze layout when prompted
 
-Maze Symbols
-Symbol          Meaning
-S               Starting position
-G               Goal 
-.               Path
-\#              Wall
+## Maze Symbols
+| Symbol | Meaning |
+|:---:|---|
+| 'S' | Starting position |
+| 'G' | Goal position |
+| '.' | Open path |
+| '#' | Wall |
 
 #### Learning Method
 The agent uses Q-learning to learn which actions are useful in each maze position through repeated training episodes.
